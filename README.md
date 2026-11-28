@@ -18,9 +18,9 @@
 
 | Проект | Исходный код | Открыть сайт |
 |---|---|---|
-| **Shawarma Master** | [Репозиторий](https://github.com/Vika-web700/shawarma-master) | [Посмотреть сайт](https://vika-web700.github.io/shawarma-master/) |
-| **Veronika Nail Studio** | [Папка с проектом](https://github.com/Vika-web700/shawarma-master/tree/main/manicure) | [Открыть сайт](https://vika-web700.github.io/shawarma-master/manicure/) |
-| **Моё портфолио** | [Папка с проектом](https://github.com/Vika-web700/shawarma-master/tree/main/about) | [Открыть сайт](https://vika-web700.github.io/shawarma-master/about/) |
+| **Shawarma Master** | [Репозиторий](https://github.com/Vika-web700/web-projects) | [Посмотреть сайт](https://vika-web700.github.io/web-projects/) |
+| **Veronika Nail Studio** | [Папка с проектом](https://github.com/Vika-web700/web-projects/tree/main/manicure) | [Открыть сайт](https://vika-web700.github.io/web-projects/manicure/) |
+| **Моё портфолио** | [Папка с проектом](https://github.com/Vika-web700/web-projects/tree/main/about) | [Открыть сайт](https://vika-web700.github.io/web-projects/about/) |
 | **Flowvv** | [Проект на Tilda](https://flowvv.tilda.ws/) | [Открыть сайт](https://flowvv.tilda.ws/) |
 
 ### 🌱 Сейчас изучаю
