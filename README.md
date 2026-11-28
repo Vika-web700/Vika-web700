@@ -16,12 +16,12 @@
 
 ### 💻 Мои проекты
 
-| Проект | Описание |
-|---|---|
-| [Shawarma Master](https://github.com/Vika-web700/shawarma-master) | Сайт меню с корзиной и интерактивными элементами |
-| [Veronika Nail Studio](https://vika-web700.github.io/shawarma-master/manicure/) | Сайт студии маникюра с услугами и формой записи |
-| [Мой сайт](https://vika-web700.github.io/shawarma-master/about/) | Небольшая страница-портфолио |
-| [Flowvv](https://flowvv.tilda.ws/) | Сайт, созданный на Tilda |
+| Проект | Исходный код | Открыть сайт |
+|---|---|---|
+| **Shawarma Master** | [Репозиторий](https://github.com/Vika-web700/shawarma-master) | [Посмотреть сайт](https://vika-web700.github.io/shawarma-master/) |
+| **Veronika Nail Studio** | [Папка с проектом](https://github.com/Vika-web700/shawarma-master/tree/main/manicure) | [Открыть сайт](https://vika-web700.github.io/shawarma-master/manicure/) |
+| **Моё портфолио** | [Папка с проектом](https://github.com/Vika-web700/shawarma-master/tree/main/about) | [Открыть сайт](https://vika-web700.github.io/shawarma-master/about/) |
+| **Flowvv** | [Проект на Tilda](https://flowvv.tilda.ws/) | [Открыть сайт](https://flowvv.tilda.ws/) |
 
 ### 🌱 Сейчас изучаю
 
